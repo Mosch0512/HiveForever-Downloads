@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 06 Dec 2026 22:21:23 +0000
+Label: HiveForever
+Origin: HiveForever
+Suite: stable
+MD5Sum:
+ 85b8592284b551dc96cd6901925a8b09              146 Release
+ 46c055f061472a4dcea8179e42fa1120              797 main/binary-amd64/Packages
+ c82cd9ddd123e3e45caa026376b204cc              524 main/binary-amd64/Packages.gz
+SHA1:
+ 23198c599f006ab52ad53b3e6405a95cc0301809              146 Release
+ 13cf66029c6c1dc7967fdaf7dc3eb11fb686370e              797 main/binary-amd64/Packages
+ 796b6262ce4328a443847f011a5e30a96d284014              524 main/binary-amd64/Packages.gz
+SHA256:
+ c978f909eb10fd3bc74b98c972fb4802bd3042db414153d215dd121b33fe3e93              146 Release
+ 38a34b1cde03a7d7eb575ec6b876573a8e1df4a672804554eb0908c2544281c9              797 main/binary-amd64/Packages
+ 9ed7f515518d7e36f77399a007392c51b8e0cb934975543a45306b7253f2a495              524 main/binary-amd64/Packages.gz
+SHA512:
+ 2c22d331b260e638d5be8da22713e79806869255805506902ef2ce18d7d002c9c39e916980757b66eac2103d8db5422de6076e6a09c2b139b4e8951f593b4d05              146 Release
+ 848a416fee809dce4822ee44b1a9f5c8cc7ac37a6f7dc686d695ec8387be5ef535ae4eb727be9e59f3f50c12c7071fc7d4c71eaac3bbf506a9a0e8f4c6066605              797 main/binary-amd64/Packages
+ b558338a85e2e3a8a65ac2d51df9a8ac112634fd5c3f04af6068c33e3dc74aea6466d4a162cd4edb0a1b71971b4d30628e1f972169ec05c18bcf3d7ccec0cc95              524 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTHo6np39bCWzVJi6SS7NTspSqLHQUCaxXf4wAKCRCS7NTspSqL
+HWpQAP9HEXrjEg7hddPhXGEotRSxfjfD2FxMPvFcHdCRfqaI9wEAsKb9xLmYD+r2
+Tr7s1Vz36lUW/twPuWDiEA9362YqBQw=
+=PYnc
+-----END PGP SIGNATURE-----
