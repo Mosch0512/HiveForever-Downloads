@@ -4,30 +4,30 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 07 Dec 2026 22:26:40 +0000
+Date: Mon, 07 Dec 2026 23:45:00 +0000
 Label: HiveForever
 Origin: HiveForever
 Suite: stable
 MD5Sum:
- 8759f4ee2ae7b476493b94ef5e1662ab              146 Release
- 82310c6db79f762c0692c5383cbcfa49              797 main/binary-amd64/Packages
- 5d3aedecf5d7cb2fe0592b12d184ce66              521 main/binary-amd64/Packages.gz
+ ed16f1fdb54f635f7790626a09c0e6d0              146 Release
+ 34c240bfe8eb3820edb71ff3e7efd4c9              797 main/binary-amd64/Packages
+ 99b351f39c8dfeedd0fef8503776f380              521 main/binary-amd64/Packages.gz
 SHA1:
- ad1d5267ea75425fde39072504e35b3e06126c1e              146 Release
- 748b23bcf27c00766bdf743cfb8cd2788ed05923              797 main/binary-amd64/Packages
- 0f5bf0479425167b1da0895d43fb086be5f9147b              521 main/binary-amd64/Packages.gz
+ 9d86d57727d305bb525731557def97afb8311d18              146 Release
+ eceab127f54b31146c5f10fd9c1ce392bc9db836              797 main/binary-amd64/Packages
+ aa1414b59439014a4aae8121a079e7749d97f99f              521 main/binary-amd64/Packages.gz
 SHA256:
- f5b84a8f85fdc4f1426fd985213716eca69719da1fee6617f07915d76a847522              146 Release
- e0489e85346c3e68cdbb8ffacc897f24a10342b8cfe69750a7b49f3b95837698              797 main/binary-amd64/Packages
- 0fde9caf55883189efab114c03f1a454bf92c16ae83467d1e9879113a7c12b13              521 main/binary-amd64/Packages.gz
+ 8dab470d6f2a92101729f4c86fd940f82f1cdd97cbee5332d81195618ae2fd16              146 Release
+ ac8acd44e6e64728648c66937183820c48f76596334e8cfa039ad4c0c5db0e6d              797 main/binary-amd64/Packages
+ 73fdbe46d04846e3f0a185499b5fcbc815e71bcbad7f62d9d83d2a120dbe2ffd              521 main/binary-amd64/Packages.gz
 SHA512:
- 380141567063d22e7a7a1aaf5f5d791826ba649b30ecc130654fe4d27f077487b006f6705bf5040ee37513c76adc77f0921349daa4d5d523595fbe48d9cf0647              146 Release
- 9c2f9417eb3f34d6c6057c95e796676496ffac2189378f9a803c1e8732d128052e2cbeedac93d2960d4ba58bfb70841a4f0167dbbd57477a1aadd5774c67093c              797 main/binary-amd64/Packages
- fb4c6fbfce8633776dbdecfea6de2ff71f7ee1f1097f15abc4794afaa009d7b8092989af9a7025103284092c066d282c5c9a8f5fcb600f804e9bd8d894db8c85              521 main/binary-amd64/Packages.gz
+ a68b712472b7371740e837ff2e1e2bee65c26b7511c5e3e94248e46bc2ee515e9996e27cb8508842b9cfb91d123c650b72e63ac62ad91181b32072714eb051a4              146 Release
+ 470da75866c1d21af1723efff7d89df662fbf6fc94c3dc44942142902d29f56479bff666e7c13a4646dc4c5eb53a61692af57f0dfbda87137641f257318c0b9c              797 main/binary-amd64/Packages
+ ba0a1686a56b409931d9999c4d9fc86843c335732cf7da1fc8be562fb9629b0254a35d42faf4dfc7d3f56118a113d72c979d41322015898cf6df1276560c18bf              521 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTHo6np39bCWzVJi6SS7NTspSqLHQUCaxcyoAAKCRCS7NTspSqL
-HdDwAQD+u6KNDyYP8DOz3dT2m0cavv8211Q0SGcwJHn7Ixq0FAD8DAZfVn4rek/l
-EmdM/jEFG6oR4Wpc/maExDUbLwOpIQA=
-=TTLD
+iHUEARYKAB0WIQTHo6np39bCWzVJi6SS7NTspSqLHQUCaxdE/AAKCRCS7NTspSqL
+HQeVAP43wM9wPHUy18ogMEVwvCSxtH4iHJGkS+WxdmPjlrhIeQD/SzhY1DJFM/UE
+QDXCteoFVskrCbeb1dXeQSFAqAPddwA=
+=1oe2
 -----END PGP SIGNATURE-----
