@@ -1,15 +1,15 @@
 Package: hiveforever-uploader
-Version: 0.8.37
+Version: 0.8.38
 Architecture: amd64
 Maintainer: HiveForever <noreply@hiveforever.de>
 Installed-Size: 16394
 Depends: libc6, libwayland-client0, libwayland-cursor0, libwayland-egl1, libx11-6, libx11-xcb1, libxkbcommon0, libxkbcommon-x11-0, libegl1, libxcursor1, libxfixes3
 Recommends: pkexec | policykit-1, zenity, gnome-shell-extension-appindicator
-Filename: pool/main/hiveforever-uploader_0.8.37_amd64.deb
-Size: 6801238
-MD5sum: 7fc7f7a8fec22be65b8131c5d8e924e4
-SHA1: 084289331a72fbb09b14171978ce490a6a57614d
-SHA256: 3ea8f2680b5a8dcbed52e7aa85ed0071db7adcdacb700816bd597fddc2eae8b2
+Filename: pool/main/hiveforever-uploader_0.8.38_amd64.deb
+Size: 6801230
+MD5sum: b9ed3555f5f6ad4144707ffc71dfe6b3
+SHA1: cdf684def8370c4a7dde8e4e97528d02dc4981fd
+SHA256: f2999c2038749b9d292e5153af9d6c624544532bb69955fb821d4d8bbf738920
 Section: utils
 Priority: optional
 Homepage: https://github.com/Mosch0512/HiveForever
